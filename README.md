@@ -2,14 +2,13 @@
 
 ### `Hi there!`
 
-I'm [`Adam`](https://www.adamciszek.ca), and I like working on software projects.
+I'm [`Adam`](https://www.adamciszek.com), and I like working on software projects.
 
 I love turning ideas into aesthetic, minimal, and clean web apps that are functional and feel effortless to use.
 
 ```
 Tech Stack:
-├── ⚛️ React.js
-├── 📱 React Native
+├── ⚛️ React.js / Next.js
 ├── ⚡ JavaScript/TypeScript
 ├── 🎨 CSS/SCSS
 ├── 🔥 Firebase
