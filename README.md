@@ -11,6 +11,6 @@ Tech Stack:
 ├── ⚛️ React.js / Next.js
 ├── ⚡ JavaScript/TypeScript
 ├── 🎨 CSS/SCSS
-├── 🔥 Firebase
-└── 🛠️ Git
+├── 🔥 Vercel
+└── 🛠️ Supabase
 ```
